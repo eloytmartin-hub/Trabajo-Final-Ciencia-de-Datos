@@ -1,0 +1,1 @@
+Arrancar RStudio desde el archivo trabajo_final.Rproj para reproducir los scripts. 
